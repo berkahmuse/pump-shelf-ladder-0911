@@ -29,3 +29,5 @@ Entry for the make.fun bounty [Pump.fun 6H Paper Sprint (Dec 15)](https://make.f
   20-coin round-trip bar.
 
 Deterministic: no clock, no randomness, no network.
+
+Bounty page: https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815
